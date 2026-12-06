@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="indie-header"> <img src="image/indie-logo.jpg" alt="Indie Catalog Logo"> </header>
+    <header>
+    <header>
+        <nav aria-label="Secondary Navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="series.html">Series</a></li>
+                <li><a href="films.html">Films</a></li>
+                <li><a href="comics.html">Comics</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+<form action="https://formsubmit.co/maxene.cadag@my.marianas.edu" method="POST" target="hidden-iframe">
+  <h1>Contact Us</h1>
+  <p>Give us an Email if you have any questions, feedback, or links to upcoming pilots or series to add to the catalog!</p>
+  <input type="hidden" name="_next" value="http://127.0.0.1:3000/contact.html">
+
+  <label for="name">Name:</label>
+  <input type="text" id="name" name="name" required>
+
+  <label for="email">Email:</label> 
+  <input type="email" id="email" name="email" required>
+
+  <label for="message">Message:</label>
+  <textarea id="message" name="message" required></textarea>
+
+  <button type="submit">Send Message</button>
+</form>
+
+<iframe name="hidden-iframe" style="display:none;"></iframe>
+</body>
